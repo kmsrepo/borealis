@@ -1,0 +1,18 @@
+[package]
+name = "borealis-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+borealis-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+borealis-native.workspace = true
+borealis-web.workspace = true
+borealis-fetch.workspace = true
+clap.workspace = true
+
+[[bin]]
+name = "borealis"
+path = "src/main.rs"

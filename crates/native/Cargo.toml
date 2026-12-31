@@ -1,0 +1,17 @@
+[package]
+name = "borealis-native"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+borealis-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+prost.workspace = true
+base64.workspace = true
+flate2.workspace = true
+sha2.workspace = true
+
+[build-dependencies]
+prost-build.workspace = true

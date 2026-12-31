@@ -1,0 +1,17 @@
+[package]
+name = "borealis-fetch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+borealis-core.workspace = true
+serde.workspace = true
+sha1.workspace = true
+sha2.workspace = true
+ureq.workspace = true
+# Free disk space and O_NOFOLLOW; already in the lock file through tempfile.
+rustix = { version = "1", default-features = false, features = ["std", "fs"] }
+
+[dev-dependencies]
+tempfile = "3"

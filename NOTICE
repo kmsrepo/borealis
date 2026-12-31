@@ -1,0 +1,17 @@
+borealis
+Licensed under the GNU General Public License, version 3 or (at your option) any later version
+(SPDX: GPL-3.0-or-later). The full text is in LICENSE.
+
+borealis is derived from these works, Copyright Aurora OSS:
+
+  Aurora Store 4.8.6, GPL-3.0-or-later
+    https://gitlab.com/AuroraOSS/AuroraStore
+
+  gplayapi 4.0.1, GPL-3.0-or-later
+    https://gitlab.com/AuroraOSS/gplayapi
+
+The protocol knowledge, request formats and device profiles come from those projects. They were
+rewritten in Rust and changed for this project in 2026. borealis is a separate project. It is not
+made, endorsed or supported by Aurora OSS, and it is not affiliated with Google.
+
+Google Play and Android are trademarks of Google LLC.
